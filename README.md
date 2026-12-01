@@ -6,4 +6,4 @@
 
 ## 发布
 
-在 Releases 建立草稿，上传同版的 `tidal-apartment-web.zip` 和 `TidalApartment-Windows.zip`。发布草稿后，GitHub Actions 将网页包部署到 Pages 的 `/play/`。需要回滚时，从 Actions 手动指定已验收的版本标签。
+在 Releases 建立草稿，使用以 `v` 开头的版本标签，上传同版的 `tidal-apartment-web.zip` 和 `TidalApartment-Windows.zip`。发布草稿后，GitHub Actions 将网页包部署到 Pages 的 `/play/`。需要回滚时，从 Actions 手动指定已验收的版本标签。

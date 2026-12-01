@@ -1,6 +1,6 @@
 # 单身公寓的潮汐与幽灵
 
-[网页版](https://resume.meawyo.fun/tidal/) · [下载 Windows 版](https://github.com/Meawerful/TidalApartment-WEB-out/releases/latest/download/TidalApartment-Windows.zip)
+[网页版](https://tidal.meawyo.fun/) · [下载 Windows 版](https://github.com/Meawerful/TidalApartment-WEB-out/releases/latest/download/TidalApartment-Windows.zip)
 
 每次启动可填写自己的 DeepSeek API Key，或选择离线游玩。输入的密钥只在本次会话内存中使用，在线对白由游戏直接向 DeepSeek 请求。
 

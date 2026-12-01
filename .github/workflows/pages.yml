@@ -17,7 +17,6 @@ jobs:
   package:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/configure-pages@v5
       - name: Unpack the exported game
         env:
           GH_TOKEN: ${{ github.token }}

@@ -6,9 +6,9 @@
 
 ## 本次更新
 
-阿澈会从你手里的旧物说起。睡醒提示、对白和手记跟随这次游玩的发现推进，错过打捞或隔晚再来，也能接上后面的往事。
+七晚的对白从你捞到的旧物、收音机里的呼喊和灶上的热汤说起。阿澈闲下来会看水线、守汤或让出过道。第一晚不知从哪里找吃的，可以翻开手记，看何时捉蟹、怎样开火；第三次涨潮前也会提醒你留意床铺。
 
-[查看此版更新说明](https://github.com/Meawerful/TidalApartment-WEB-out/releases/tag/v2026.12.01.4)
+[查看此版更新说明](https://github.com/Meawerful/TidalApartment-WEB-out/releases/tag/v2026.12.02)
 
 ## 游玩
 

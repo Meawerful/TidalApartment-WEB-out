@@ -1,6 +1,6 @@
 # 单身公寓的潮汐与幽灵
 
-[网页版](https://tidal.meawyo.fun/) · [下载 Windows 版](https://github.com/Meawerful/TidalApartment-WEB-out/releases/latest/download/TidalApartment-Windows.zip)
+[在线游玩《单身公寓的潮汐与幽灵》](https://tidal.meawyo.fun/)
 
 游戏默认离线。从封面底部的「对白模式」可以填写自己的 DeepSeek API Key。输入的密钥只在本次会话内存中使用，在线对白由游戏直接向 DeepSeek 请求。
 
@@ -11,8 +11,4 @@
 - 在灶边可以选鲜食、补水添柴，等汤煮好后直接喝或盛走。工作台分为制作和晾晒两页，台面上的物资可以按需拿取。
 - 背包有八格主袋和三格快捷栏，物品名称旁配有图标。旧存档的侧袋物资会并入主袋，多出的物资可在工作台领取。
 
-[查看此版更新与下载](https://github.com/Meawerful/TidalApartment-WEB-out/releases/tag/v2026.12.01.3)
-
-## 发布
-
-在 Releases 建立草稿，使用以 `v` 开头的版本标签，上传同版的 `tidal-apartment-web.zip` 和 `TidalApartment-Windows.zip`。发布草稿后，GitHub Actions 将网页包部署到 Pages 的 `/play/`。需要回滚时，从 Actions 手动指定已验收的版本标签。
+[查看此版更新说明](https://github.com/Meawerful/TidalApartment-WEB-out/releases/tag/v2026.12.01.3)

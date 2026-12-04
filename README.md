@@ -6,9 +6,9 @@
 
 ## 本次更新
 
-标题封面铺满窗口时会暂停绘制背后的公寓。灶台、工作台和阳台栏杆的纯色零件现在共用一张调色板，室内场景每帧需要的绘制调用更少。
+阿澈现在会按你说的话接茬。问他过得好不好、跟他说起家里的床，或是问公寓的床有没有进水，他收到的现场信息各不相同。旧物回忆仍跟着这局已经聊过的事展开。
 
-[查看此版更新说明](https://github.com/Meawerful/TidalApartment-WEB-out/releases/tag/v2026.12.04.3)
+[查看此版更新说明](https://github.com/Meawerful/TidalApartment-WEB-out/releases/tag/v2026.12.05)
 
 ## 网页入场方式
 

@@ -6,9 +6,15 @@
 
 ## 本次更新
 
+标题封面铺满窗口时会暂停绘制背后的公寓。灶台、工作台和阳台栏杆的纯色零件现在共用一张调色板，室内场景每帧需要的绘制调用更少。
+
+[查看此版更新说明](https://github.com/Meawerful/TidalApartment-WEB-out/releases/tag/v2026.12.04.3)
+
+## 网页入场方式
+
 打开网页时会先问「是否全屏游玩？」。选择「全屏游玩」或「窗口游玩」后，游戏才开始加载。浏览器未允许全屏时会自动以窗口模式继续。
 
-[查看此版更新说明](https://github.com/Meawerful/TidalApartment-WEB-out/releases/tag/v2026.12.04.2)
+[全屏入场更新说明](https://github.com/Meawerful/TidalApartment-WEB-out/releases/tag/v2026.12.04.2)
 
 ## 阿澈分工与鲜食分格
 

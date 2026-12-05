@@ -6,6 +6,12 @@
 
 ## 本次更新
 
+在开场和设置的对白模式页，点「粘贴」即可填入从其他应用复制的 API Key，点「复制」可复制当前输入框里的密钥。浏览器未允许读取剪贴板时，可在密码框里长按粘贴或使用系统粘贴快捷键，再点「确定」。
+
+[查看此版更新说明](https://github.com/Meawerful/TidalApartment-WEB-out/releases/tag/v2026.12.05.1)
+
+## 阿澈的在线对白
+
 阿澈现在会按你说的话接茬。问他过得好不好、跟他说起家里的床，或是问公寓的床有没有进水，他收到的现场信息各不相同。旧物回忆仍跟着这局已经聊过的事展开。
 
 [查看此版更新说明](https://github.com/Meawerful/TidalApartment-WEB-out/releases/tag/v2026.12.05)

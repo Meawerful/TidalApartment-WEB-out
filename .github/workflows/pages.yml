@@ -34,6 +34,9 @@ jobs:
           mkdir -p site/play
           unzip -q web.zip 'index.html' 'index.js' 'index.wasm' 'index.pck' 'index.*.js' 'index*.png' 'licenses/*.txt' 'licenses/*.md' -d site/play
           for f in index.html index.js index.wasm index.pck; do test -s "site/play/$f"; done
+          mkdir -p site/privacy
+          gh api -H 'Accept: application/vnd.github.raw+json' "$repo/contents/privacy/index.html?ref=$GITHUB_SHA" > site/privacy/index.html
+          test -s site/privacy/index.html
           printf '%s\n' '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=./play/"><title>单身公寓的潮汐与幽灵</title><a href="./play/">进入游戏</a></html>' > site/index.html
       - uses: actions/upload-pages-artifact@v4
         with:
